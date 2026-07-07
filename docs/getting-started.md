@@ -19,6 +19,16 @@ The plugins that runs in your Backstage app search for credentials in the follow
 1. Amazon Elastic Container Service (Amazon ECS) task metadata service
 1. Amazon Elastic Compute Cloud (Amazon EC2) instance metadata service
 
+You can also explicitly configure AWS credentials in your `app-config.yaml`:
+
+```yaml
+aws:
+  mainAccount:
+    accessKeyId: ${AWS_ACCESS_KEY_ID}
+    secretAccessKey: ${AWS_SECRET_ACCESS_KEY}
+    region: us-east-1
+```
+
 We recommend that you don't hard-code long lived AWS credentials in your production Backstage application configuration. Hard-coding credentials is risky and might expose your access key ID and secret access key.
 
 Instead, we recommend that you use short lived AWS credentials for your production Backstage application by deploying it to Amazon ECS, Amazon Elastic Kubernetes Service (Amazon EKS), or Amazon EC2. For more information about deploying Backstage to Amazon EKS using a Helm chart or to Amazon ECS on AWS Fargate using the AWS Cloud Development Kit (CDK), see [Deploying Backstage](https://backstage.io/docs/deployment/) in the Backstage documentation.
