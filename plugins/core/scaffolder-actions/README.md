@@ -11,7 +11,7 @@ It provides scaffolder actions to:
 
 ## Installing
 
-This guide assumes that you are familiar with the general [Getting Started](../../docs/getting-started.md) documentation and have assumes you have an existing Backstage application.
+This guide assumes that you are familiar with the general [Getting Started](../../docs/getting-started.md) documentation and have an existing Backstage application with [AWS credentials configured](../../docs/getting-started.md#aws-credentials).
 
 Install the backend package in your Backstage app:
 
